@@ -1,0 +1,65 @@
+form{
+    width: 600px;
+    margin: 0 auto 50px;
+    padding: 10px;
+    
+}
+
+input[type=text],
+input[type=email],
+textarea{
+    width: 96%;
+    padding: 10px;
+    font-size: 18px;
+    margin-bottom: 15px;
+    border: 1px solid #000;
+    border-radius: 10px;
+}
+
+textarea{resize: none;}
+
+.botoes{
+    text-align: center;
+    margin-top: 25px;
+}
+
+.limpar, .enviar{
+    font-size: 20px;
+    font-weight: bold;
+    padding: 10px 30px;
+    border-radius: 10px;
+}
+
+.limpar{
+    border: 2px solid #900;
+}
+
+.limpar:hover{
+    background-color: #900;
+    color: #fff;
+}
+
+.enviar{
+    border: 2px solid #060;
+    transition: all 0.5;
+}
+
+.enviar:hover{
+    background-color: #060;
+    color: #fff;
+}
+
+fieldset{
+    border: 2px solid #000;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+legend{
+    font-size: 20px;
+    color: #acc236;
+    font-weight: bold;
+    margin-left: 25px;
+    padding-left: 15px;
+    padding-right: 15px;
+}

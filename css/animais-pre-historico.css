@@ -1,0 +1,10 @@
+.midia{
+    width: 1000px;
+    margin: 0 auto 200px;
+}
+
+video{
+    float: left;
+    width: 480px;
+    padding-right: 20px;
+}
